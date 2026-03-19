@@ -1,0 +1,702 @@
+:root{
+    --colorPrincipal:#5B1B30;
+    --letrasnav:#AC9758;
+    --blanco:#FFFFFF;
+    --negro:#000000;
+    --contraste:#FEEBEB;
+    --colorSecundario:#9F1442;
+}
+
+
+
+body{
+    background-color: var(--contraste);
+    font-size: 16px;
+
+}
+
+h1{
+    width: 50%;
+
+    text-shadow: 0pt 4pt var(--negro);
+    color: var(--blanco);
+}
+
+.texto{
+    margin:2% 15% ;
+
+    text-align: center;
+}
+
+.navbar{
+    background-color: var(--colorPrincipal)!important;
+    height: auto;
+    padding: 0% !important;
+}
+ .navbar-toggler-icon{
+    background-color: var(--letrasnav);
+    color: var(--letrasnav);
+ }
+
+ .navbar-collapse{
+    margin-right: 0;
+ }
+
+span{
+    color: var(--letrasnav) !important;
+}
+.nav-link{
+    color: var(--letrasnav);
+    font-size: 1.1rem; 
+    font-weight: 500;
+    margin: 0 25px;
+}
+
+.nav-link{
+    --bs-nav-link-hover-color:var(--contraste);
+}
+
+
+
+ footer a img{
+    height: auto;
+    width: auto;
+    max-width: 130%;
+} 
+footer{
+    background-color: var(--colorPrincipal);
+    color: var(--letrasnav);
+    text-align: center;
+    margin: 0;
+}
+footer h5 {
+  font-size: 13pt;
+  margin-top: 1rem;
+}
+
+footer svg {
+  width: 30px;
+  height: 30px;
+}
+footer .mb-4 {
+    align-self: center;
+}
+.hero {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  background-color: var(--contraste);
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-text {
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-25%, -35%);
+    text-align: center;
+    color: var(--blanco);
+
+}
+
+.hero-text h1 {
+  font-weight: 700;
+  line-height: 1.4;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+}
+.card {
+  background-color: var(--contraste);
+  border: none;
+  width: 90%;
+  
+}
+.card img {
+    object-fit: cover;
+    height: 100%;
+    border-radius: 30pt;
+}
+.carousel .card{
+    width: auto;
+    align-self: center;
+    border-radius: 30pt;
+    background-color: var(--blanco);
+    box-shadow:  1px 1px 3px 1px var(--negro);
+}
+.col-md-6 .card{
+    width: 70%;
+}
+#Cambio {
+    background-color: var(--colorSecundario);
+    color: var(--blanco);
+}
+#Cambio .modal-body h5{
+    color: var(--colorSecundario);
+
+}
+.carousel-indicators{
+    margin-bottom: 0% !important;
+}
+.carousel-indicators [data-bs-target]{
+    background-color: var(--colorPrincipal);
+    height: 15px;
+    border-radius:47%;
+
+}
+#carouselHistoria .card{
+    width: 100%;
+}
+#Cambio h5{
+    color: var(--blanco);
+}
+.card-body h5 {
+
+  margin-bottom: 1rem;
+  color: var(--colorSecundario);
+}
+
+.card-body p {
+  font-size: 14pt;
+  text-align: justify;
+  line-height: 1.8;
+  margin-right: 10pt;
+}
+
+.inicio-filas{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: center;
+}
+.inicio-filas h5, .inicio-filas p{
+    padding-left: 10%;
+    padding-right: 5%;
+}
+.inicio-filas h5{
+    color: var(--colorSecundario);
+}
+.inicio .d-flex{
+    flex-direction: column;
+}
+.ImaInic{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    padding: 4% 0;
+
+}
+.card-Vino{
+    background-color: var(--blanco);
+    margin-bottom: 2rem;
+    
+}
+.card-Vino img{
+    height: 25%;
+    width: 50%;
+}
+#Blanco, #Tinto,#Formulario{
+    background-color: var(--colorPrincipal);
+}
+
+
+.card-body h5 {
+    color: var(--colorSecundario);
+}
+
+
+
+
+.card-body p {
+    text-align: justify;
+}
+
+.nav-item{
+    color: var(--letrasnav);
+    z-index: 1;
+}
+
+.row{
+    margin: 0% !important;
+    bottom: 20% !important;
+}
+
+form input, form textarea, form button {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    background-color: var(--colorSecundario);
+    color: var(--blanco);
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: var(--colorPrincipal);
+}
+footer h5:hover{
+    text-decoration:underline;
+}
+#Carrusel-inicio{
+    position: relative;
+    left: 10%;
+}
+
+
+.carousel-indicators button{
+    color: var(--colorSecundario)!important;
+    border-radius: 4px;
+}
+.carousel-indicators .active{
+    color: var(--colorPrincipal) !important;
+}
+
+.carousel-control-next-icon, .carousel-control-prev-icon{
+    background-color: var(--colorSecundario);
+
+}
+
+.carousel-item img{
+    max-height: 500px;
+    width: 100%;
+    object-fit: contain;
+}
+.carousel p, .carousel h5{
+    color: var(--negro);
+    text-align: center;
+ }
+ .carousel{
+    padding-bottom: 3%;
+ }
+ 
+@media (prefers-reduced-motion: reduce) {
+    .carousel-item {
+        transition: opacity .15s linear!important;
+    }
+}
+
+.icono:hover{
+    width: 30px;
+    height: 30px;
+}
+
+
+/* --- Estilos específicos para las Cards de Turismo --- */
+
+.row.row-cols-1.row-cols-md-3.g-4.mb-5 {
+    
+    margin-bottom: 5rem !important; 
+    margin-top: 3rem !important;
+}
+
+/* Separa el formulario del footer */
+
+#Formulario {
+    margin-bottom: 4rem !important; 
+}
+
+footer {
+    
+    width: 100%; 
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    margin: 0;
+    
+}
+
+
+
+/* Media query para asegurar que se vea bien en móviles */
+
+@media (max-width: 575px) {
+    footer .row {
+        justify-content: space-around; 
+    }
+    footer .col-sm-4 {
+        margin-bottom: 1.5rem !important; 
+    }
+    footer .col-sm-2 {
+        margin: 0;
+        padding: 0.5rem; 
+    }
+}
+
+.tour-card-header {
+    
+    background-color: var(--colorPrincipal) !important;
+    color: var(--letrasnav) !important;
+    border-bottom: 2px solid var(--letrasnav);
+}
+
+.tour-card-body {
+    
+    background-color: var(--contraste);
+}
+
+.tour-card-subtitle {
+   
+    color: var(--colorPrincipal) !important;
+    font-weight: bold;
+}
+
+.tour-card-list li {
+    
+    color: var(--negro);
+    font-family: "Lora", serif;
+}
+
+
+/* Estilo para el borde de la card "Premium" destacada */
+.tour-card-premium {
+    
+    border: 4px solid var(--letrasnav) !important;
+}
+
+/* --- Estilos específicos para la página de Tienda --- */
+
+.tienda .card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+.tienda .card{
+    background-color: var(--blanco); 
+    border: 1px solid var(--colorSecundario); 
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+
+.tienda-title {
+    color: var(--colorPrincipal);
+    text-transform: uppercase;
+}
+.tienda img{
+    height: 250px; 
+    width: auto;
+    object-fit: contain;
+    padding: 15px;
+}
+.tienda .card-footer{
+    background-color: var(--blanco);
+}
+
+.inicio .btn{
+    background-color: var(--colorSecundario);
+    color: var(--blanco);
+    border-radius: 30%;
+    width: 25%;
+    align-self: center;
+    border:#FFFFFF;
+}
+
+.tienda .card-title {
+    color: var(--colorPrincipal);
+    margin-bottom: 0.5rem;
+}
+
+.tienda .card-text {
+    color: var(--negro);
+    overflow: hidden;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.tienda .price {
+
+    color: var(--colorSecundario); 
+    margin-bottom: 1rem;
+    text-align: center;
+    font-size: 2rem; 
+    font-weight: bold;
+}
+
+.tienda .btn {
+    background-color: var(--colorSecundario);
+    border-color: var(--colorSecundario);
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.tienda-btn:hover {
+    background-color: var(--colorPrincipal);
+    border-color: var(--colorPrincipal);
+}
+.navbar-nav{
+    flex-direction: row;
+    justify-content: space-between;
+}
+/* Fuentes */
+
+.lora-Contenido {
+  font-family: "Lora", serif !important;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 1rem; 
+}
+.playfair-display-Titulo {
+  font-family: "Playfair Display", serif !important;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 2.083rem ;
+}
+
+.playfair-Subtitulo {
+  font-family: "Playfair", serif !important; 
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+  font-variation-settings:"wdth" 100;
+  font-size: 1.667rem ; 
+}
+
+
+.playfair-Navegacion {
+  font-family: "Playfair", serif !important;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:"wdth" 100;
+  
+
+}
+
+/*  Estilos para las categorías de vinos  */
+
+.nav-pills .nav-link {
+    
+    color: #333; 
+    background-color: transparent; 
+    border: 2px solid #AC9758;
+    margin: 0 10px;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+/* 2. Estilo cuando el mouse está sobre el botón */
+.nav-pills .nav-link:hover {
+    color: #fff; 
+    background-color: #AC9758; 
+    border-color: #AC9758;
+}
+
+/* 3. Estilo para el botón de categoría ACTIVO */
+.nav-pills .nav-link.active {
+    
+    color: #fff;
+    background-color: #AC9758; 
+    border-color: #AC9758;
+    box-shadow: none; 
+}
+
+
+.nav-link-active {
+    color: var(--letrasnav) !important;
+    text-decoration: underline;
+    text-decoration-color: var(--letrasnav);
+    text-underline-offset: 5px;
+}
+
+
+@media  (max-width:991px )  {
+
+    .Mobil .carousel-item .card{
+        border-radius: 0%;
+        margin-top: 2%;
+    }
+    .Mobil img{
+        height: auto;
+        padding: 0!important;
+
+    }
+    .Mobil .carousel-inner{
+        height: 50%;
+    }
+    footer .mb-4 {
+    align-self:center;
+    }
+   
+
+     .hero-text  {
+        font-size:100%!important;
+
+    }
+
+     .nav-link{
+
+        margin: 0%;
+        float: right;
+    } 
+
+    .card img {
+        width: 100%;
+        border-radius: unset;
+        padding: 15%;
+    }
+
+    .card-body{
+        text-align: center;
+    }
+    .carousel-item .card{
+        width: 100% !important;
+        height: 50% !important;
+        overflow:auto;
+    }
+    .ImaInic{
+        object-fit: cover;
+        height: 100%;
+        width: 100%;
+        padding: 4% 4%;
+
+    }
+    .inicio-filas{
+        display: block;
+        
+    }
+    .inicio-filas h5, .inicio-filas p{
+        padding-left: 10%;
+        padding-right: 5%;
+        padding-top: 2%;
+    }
+
+
+    
+
+
+}
+ 
+@media (max-width:565px){
+    .nav-link{
+        font-size: 75% ;
+    }
+    .hero-text h1{
+        font-size:100% ;
+    }
+    .hero-text{
+        top: 30%;
+
+    }
+    .hero{
+        height: fit-content;
+    }
+    #Logo{
+        width: 50% ;
+        height: 50%;
+    }
+    .hero img{
+        height: 50%;
+    }
+    .carousel-item{
+        width: 100%;
+    }
+
+}
+
+/*  Página Proceso  */
+
+.proceso .card {
+    background-color: var(--blanco); 
+    border: 1px solid var(--colorSecundario);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+.proceso .card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.proceso h1{
+    width: fit-content;
+    margin: 2rem auto;
+    padding: 0.8rem 2rem;
+
+    color: var(--colorPrincipal);
+    text-shadow: none;
+
+    border: 3px solid var(--letrasnav); 
+    border-radius: 8px;
+
+    background-color: transparent;
+}
+
+/* PAGINA RECETAS */
+
+.recetas h1{
+    width: fit-content;
+    margin: 2rem auto;
+    padding: 0.8rem 2rem;
+
+    color: var(--colorPrincipal);
+    text-shadow: none;
+
+    border: 3px solid var(--letrasnav); 
+    border-radius: 8px;
+
+    background-color: transparent; 
+}
+
+.recetas .card{
+    width: 100%;
+    margin: 0;
+    background-color: var(--blanco);
+    border: 1px solid var(--colorSecundario);
+    border-radius: 10px;
+}
+
+.recetas .card img{
+    height: 220px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.recetas .card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.recetas-section{
+    padding: 2rem 4rem;
+}
+
+.carrusel-img{
+max-width:900px;
+width:100%;
+height:auto;
+}
+
+.boton-rojo{
+    background: transparent !important;
+    border: 2px solid #FEEBEB !important;
+    color: #FEEBEB !important;
+}
+
+.boton-rojo:hover{
+    background: #FEEBEB !important;
+    color: #9F1442 !important;
+}
+.carousel-item img{
+    opacity: 0.35;
+    transform: scale(0.9);
+    transition: all 0.4s ease;
+}
+
+.carousel-item.active img{
+    opacity: 1;
+    transform: scale(1);
+}
